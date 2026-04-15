@@ -108,12 +108,7 @@ export default function LandingPage() {
             <TestimonialCardFive
             textboxLayout="default"
             useInvertedBackground={false}
-            testimonials={[
-              { id: "1", name: "Sarah J.", date: "Jan 2025", title: "Business Owner", quote: "Lance Digital completely transformed our online presence. We've seen a 40% increase in bookings!", tag: "Restaurant", avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-professional-portrait-of-a-small-busin-1776222520035-ffaf7f11.png", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-professional-portrait-of-a-small-busin-1776222642808-441757cd.png" },
-              { id: "2", name: "Michael Chen", date: "Dec 2024", title: "Manager", quote: "Professional, fast, and very affordable. My gym looks modern again.", tag: "Gym", avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-portrait-of-a-local-cafe-owner-looking-1776222529080-dfa84561.png", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-portrait-of-a-local-cafe-owner-looking-1776222653456-d62e5b9c.png" },
-              { id: "3", name: "Emily Rodriguez", date: "Nov 2024", title: "Owner", quote: "They made our salon website look stunning on all phones. Fantastic service.", tag: "Salon", avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-professional-portrait-of-a-local-gym-m-1776222538956-affc9906.png", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-professional-portrait-of-a-local-gym-m-1776222662158-08d5ae7a.png" },
-              { id: "4", name: "David Kim", date: "Oct 2024", title: "Director", quote: "The SEO work was solid. We're ranking on page 1 now.", tag: "Services", avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-portrait-of-a-local-salon-owner-1776222550653-ec97098c.png", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-portrait-of-a-local-salon-owner-1776222675492-9c46cb61.png" },
-            ]}
+            testimonials={[]}
             title="Loved by Business Owners"
             description="See how we've helped others achieve their digital potential."
           />
