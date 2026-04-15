@@ -9,6 +9,7 @@ import HeroSplitKpi from '@/components/sections/hero/HeroSplitKpi';
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
 import ProductCart from '@/components/ecommerce/cart/ProductCart';
 import TestimonialCardFive from '@/components/sections/testimonial/TestimonialCardFive';
+import TeamCardEleven from '@/components/sections/team/TeamCardEleven';
 import { BarChart, Layout, Search, Smartphone, Zap } from "lucide-react";
 
 export default function LandingPage() {
@@ -70,12 +71,22 @@ export default function LandingPage() {
           />
         </div>
 
-        <div id="hero" data-section="hero">
-            <HeroBillboardGallery 
-              title="Our Story" 
-              description="Transforming ideas into digital reality." 
-              mediaItems={[]} 
-              background={{ variant: "plain" }} 
+        <div id="meet-the-team" data-section="meet-the-team">
+            <TeamCardEleven
+                animationType="slide-up"
+                textboxLayout="split"
+                useInvertedBackground={false}
+                title="Meet Our Lead"
+                description="The driving force behind Lance Digital's growth strategy."
+                groups={[
+                    {
+                        id: "owner",                        groupTitle: "Leadership",                        members: [
+                            {
+                                id: "1",                                title: "Founder & CEO",                                subtitle: "Lance",                                detail: "With over a decade of experience, Lance leads our vision for high-converting, accessible digital solutions for small businesses.",                                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222487889-231b5b74.png"
+                            }
+                        ]
+                    }
+                ]}
             />
         </div>
 
