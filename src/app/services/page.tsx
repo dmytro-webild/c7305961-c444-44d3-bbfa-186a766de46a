@@ -60,7 +60,7 @@ export default function ServicesPage() {
             sideDescription="Everything you need to know about our web design process."
             faqsAnimation="slide-up"
             faqs={[
-              { id: "1", title: "How long does a site take?", content: "Typically 2-4 weeks depending on complexity." },
+              { id: "1", title: "How long does a site take?", content: "Typically 1-3 days depending on complexity." },
               { id: "2", title: "Is hosting included?", content: "We provide hosting guidance and setup assistance." },
             ]}
           />
