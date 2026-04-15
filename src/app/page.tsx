@@ -73,7 +73,12 @@ export default function LandingPage() {
         </div>
 
         <div id="hero" data-section="hero">
-            <HeroBillboardGallery title="Our Story" description="Transforming ideas into digital reality." mediaItems={[]} />
+            <HeroBillboardGallery 
+              title="Our Story" 
+              description="Transforming ideas into digital reality." 
+              mediaItems={[]} 
+              background={{ variant: "plain" }} 
+            />
         </div>
 
         <div id="home-features" data-section="home-features">
