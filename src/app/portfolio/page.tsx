@@ -63,7 +63,7 @@ export default function LandingPage() {
           name: "Coastal Bistro",
           price: "View Project",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222573132-7deefea0.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222573132-7deefea0.png?_wi=1",
         },
         {
           id: "2",
@@ -71,7 +71,7 @@ export default function LandingPage() {
           name: "Iron Haven Fitness",
           price: "View Project",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222584663-63bb7dfc.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222584663-63bb7dfc.png?_wi=1",
         },
         {
           id: "3",
@@ -124,7 +124,7 @@ export default function LandingPage() {
           category: "SEO",
           title: "Why Local SEO Matters",
           excerpt: "Ranking in your town is essential.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222573132-7deefea0.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222573132-7deefea0.png?_wi=2",
           authorName: "Lance Team",
           authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-professional-portrait-of-a-small-busin-1776222520035-ffaf7f11.png",
           date: "Jan 2025",
@@ -134,7 +134,7 @@ export default function LandingPage() {
           category: "Design",
           title: "Mobile First Strategy",
           excerpt: "Users are browsing on phones more than ever.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222584663-63bb7dfc.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222584663-63bb7dfc.png?_wi=2",
           authorName: "Lance Team",
           authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-portrait-of-a-local-cafe-owner-looking-1776222529080-dfa84561.png",
           date: "Feb 2025",
@@ -145,7 +145,7 @@ export default function LandingPage() {
 
   <div id="footer-main" data-section="footer-main">
       <FooterMedia
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222706904-a1fdaf26.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222706904-a1fdaf26.png?_wi=3"
       logoText="Lance Digital"
       columns={[
         {
