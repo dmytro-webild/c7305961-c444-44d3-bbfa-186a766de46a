@@ -6,7 +6,7 @@ import FaqSplitText from '@/components/sections/faq/FaqSplitText';
 import FeatureHoverPattern from '@/components/sections/feature/featureHoverPattern/FeatureHoverPattern';
 import FooterMedia from '@/components/sections/footer/FooterMedia';
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
-import { BarChart, Layout, RotateCw, Wrench } from "lucide-react";
+import { BarChart, Layout, RotateCw } from "lucide-react";
 
 export default function ServicesPage() {
   return (
@@ -46,7 +46,6 @@ export default function ServicesPage() {
               { icon: Layout, title: "Website Design", description: "Full-service custom website design tailored to your brand identity." },
               { icon: RotateCw, title: "Website Redesign", description: "Give your outdated site a modern, high-converting facelift." },
               { icon: BarChart, title: "SEO Basics", description: "Essential optimizations to make sure local customers find your business online." },
-              { icon: Wrench, title: "Maintenance & Updates", description: "Keep your site secure, updated, and performing optimally at all times." },
             ]}
             title="Our Professional Services"
             description="Comprehensive web solutions tailored for your business needs."
