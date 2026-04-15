@@ -2,30 +2,28 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactText from '@/components/sections/contact/ContactText';
-import FooterBase from '@/components/sections/footer/FooterBase';
-import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
-import { useState } from 'react';
+import ContactSplit from '@/components/sections/contact/ContactSplit';
+import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
+import FooterMedia from '@/components/sections/footer/FooterMedia';
+import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
 
 export default function ContactPage() {
-  const [isSent, setIsSent] = useState(false);
-
   return (
     <ThemeProvider
         defaultButtonVariant="icon-arrow"
         defaultTextAnimation="reveal-blur"
         borderRadius="pill"
         contentWidth="small"
-        sizing="medium"
-        background="circleGradient"
+        sizing="largeSizeMediumTitles"
+        background="aurora"
         cardStyle="glass-elevated"
-        primaryButtonStyle="gradient"
-        secondaryButtonStyle="glass"
+        primaryButtonStyle="double-inset"
+        secondaryButtonStyle="radial-glow"
         headingFontWeight="normal"
     >
       <ReactLenis root>
         <div id="nav" data-section="nav">
-            <NavbarStyleApple
+            <NavbarLayoutFloatingInline
             navItems={[
               { name: "Home", id: "/" },
               { name: "Services", id: "/services" },
@@ -34,27 +32,39 @@ export default function ContactPage() {
               { name: "Contact", id: "/contact" },
             ]}
             brandName="Lance Digital"
+            button={{ text: "Get Started" }}
           />
         </div>
 
         <div id="contact-section" data-section="contact-section">
-            {isSent ? (
-              <div className="flex flex-col items-center justify-center p-12 text-center">
-                <h2 className="text-3xl font-bold mb-4">Thank you!</h2>
-                <p>Your inquiry has been successfully sent. We will get back to you shortly.</p>
-              </div>
-            ) : (
-              <ContactText
-                text="Let’s Build Your Website"
-                background={{ variant: "plain" }}
-                useInvertedBackground={false}
-                buttons={[{ text: "Send Inquiry", onClick: () => setIsSent(true) }]}
-              />
-            )}
+            <ContactSplitForm
+            useInvertedBackground={false}
+            title="Let’s Build Your Website"
+            description="Ready to get more customers? Fill out the form below and we'll reach out to discuss your project."
+            inputs={[
+              { name: "name", type: "text", placeholder: "Name", required: true },
+              { name: "email", type: "email", placeholder: "Email", required: true },
+            ]}
+            textarea={{ name: "message", placeholder: "Tell us about your business", rows: 4, required: true }}
+            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222697285-536dbf67.png"
+          />
+        </div>
+
+        <div id="contact" data-section="contact">
+            <ContactSplit
+            useInvertedBackground={false}
+            background={{ variant: "plain" }}
+            tag="Stay Connected"
+            title="Join Our Newsletter"
+            description="Receive monthly web design tips to help your business grow."
+            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222697285-536dbf67.png"
+            mediaAnimation="opacity"
+          />
         </div>
 
         <div id="footer-main" data-section="footer-main">
-            <FooterBase
+            <FooterMedia
+            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222706904-a1fdaf26.png"
             logoText="Lance Digital"
             columns={[
               { title: "Company", items: [{ label: "About", href: "/about" }, { label: "Contact", href: "/contact" }] },
