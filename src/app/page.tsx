@@ -53,7 +53,7 @@ export default function LandingPage() {
             ]}
             enableKpiAnimation={true}
             buttons={[{ text: "Get a Free Quote", href: "/contact" }]}
-            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222487889-231b5b74.png"
+            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222487889-231b5b74.png?_wi=1"
             mediaAnimation="blur-reveal"
             avatars={[
               { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-professional-portrait-of-a-small-busin-1776222520035-ffaf7f11.png", alt: "Small business owner 1" },
@@ -82,7 +82,7 @@ export default function LandingPage() {
                     {
                         id: "owner",                        groupTitle: "Leadership",                        members: [
                             {
-                                id: "1",                                title: "Founder & CEO",                                subtitle: "Lance",                                detail: "With over a decade of experience, Lance leads our vision for high-converting, accessible digital solutions for small businesses.",                                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222487889-231b5b74.png"
+                                id: "1",                                title: "Founder & CEO",                                subtitle: "Lance",                                detail: "With over a decade of experience, Lance leads our vision for high-converting, accessible digital solutions for small businesses.",                                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222487889-231b5b74.png?_wi=2"
                             }
                         ]
                     }
