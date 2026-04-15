@@ -40,7 +40,7 @@ export default function ContactPage() {
             <ContactSplitForm
             useInvertedBackground={false}
             title="Let’s Build Your Website"
-            description="Ready to get more customers? Fill out the form below and we'll reach out to discuss your project."
+            description="Ready to get more customers? Fill out the form below and we'll reach out to discuss your project. You can also reach us directly at 971-471-6843."
             inputs={[
               { name: "name", type: "text", placeholder: "Name", required: true },
               { name: "email", type: "email", placeholder: "Email", required: true },
