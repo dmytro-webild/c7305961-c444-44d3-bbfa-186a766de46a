@@ -46,7 +46,7 @@ export default function ContactPage() {
               { name: "email", type: "email", placeholder: "Email", required: true },
             ]}
             textarea={{ name: "message", placeholder: "Tell us about your business", rows: 4, required: true }}
-            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222697285-536dbf67.png"
+            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222697285-536dbf67.png?_wi=1"
           />
         </div>
 
@@ -57,7 +57,7 @@ export default function ContactPage() {
             tag="Stay Connected"
             title="Join Our Newsletter"
             description="Receive monthly web design tips to help your business grow."
-            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222697285-536dbf67.png"
+            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CKYvzBp9a3Jl3YoTTFUEK2LbOU/a-high-end-clean-dashboard-interface-for-1776222697285-536dbf67.png?_wi=2"
             mediaAnimation="opacity"
           />
         </div>
